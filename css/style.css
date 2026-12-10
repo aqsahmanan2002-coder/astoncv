@@ -1,0 +1,377 @@
+
+/* =========================================
+   ASTONCV - PROFESSIONAL WEBSITE STYLES
+   ========================================= */
+
+:root {
+    --navy: #172554;
+    --navy-light: #243b75;
+    --blue: #3867e8;
+    --blue-light: #edf3ff;
+    --teal: #12b8a6;
+    --purple: #805ad5;
+    --background: #f5f7fc;
+    --white: #ffffff;
+    --text: #202b43;
+    --muted: #718096;
+    --border: #e5eaf3;
+    --shadow: 0 8px 28px rgba(31, 49, 91, 0.08);
+    --radius: 14px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+/* HEADER AND NAVIGATION */
+
+.site-header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 0 7%;
+    min-height: 76px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #52dfd0;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav a {
+    color: #e0e7ff;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+    color: #52dfd0;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 22px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+    text-align: center;
+}
+
+.btn-primary {
+    background: var(--blue);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: #2852c8;
+    transform: translateY(-2px);
+}
+
+.btn-teal {
+    background: var(--teal);
+    color: var(--white);
+}
+
+.btn-outline {
+    border: 1px solid var(--border);
+    color: var(--navy);
+    background: var(--white);
+}
+
+/* MAIN CONTENT */
+
+.container {
+    width: 86%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 65px 0;
+}
+
+.section-title {
+    color: var(--navy);
+    font-size: 30px;
+    margin-bottom: 12px;
+    letter-spacing: -0.8px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+/* HOMEPAGE HERO */
+
+.hero {
+    background:
+        radial-gradient(circle at 85% 20%, rgba(18, 184, 166, 0.24), transparent 30%),
+        linear-gradient(120deg, #172554, #304fa3 65%, #3867e8);
+    color: var(--white);
+    padding: 95px 7%;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.12;
+    letter-spacing: -1.8px;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #65e6d6;
+}
+
+.hero p {
+    color: #e0e7ff;
+    font-size: 18px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+/* SEARCH BAR */
+
+.search-form {
+    display: flex;
+    gap: 10px;
+    background: var(--white);
+    padding: 9px;
+    border-radius: 12px;
+    max-width: 650px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+.search-form input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px;
+    color: var(--text);
+}
+
+/* CARDS */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 25px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 35px rgba(31, 49, 91, 0.13);
+}
+
+.card h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--muted);
+}
+
+/* SKILL TAGS */
+
+.skill-tag {
+    display: inline-block;
+    padding: 5px 12px;
+    margin: 5px 4px 0 0;
+    border-radius: 20px;
+    background: var(--blue-light);
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.skill-tag.teal {
+    background: #e0faf5;
+    color: #087e70;
+}
+
+.skill-tag.purple {
+    background: #f0eaff;
+    color: #6941c6;
+}
+
+/* FORMS */
+
+.form-container {
+    max-width: 560px;
+    margin: 55px auto;
+    background: var(--white);
+    padding: 38px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.form-container h2 {
+    color: var(--navy);
+    margin-bottom: 8px;
+}
+
+.form-group {
+    margin-top: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(56, 103, 232, 0.12);
+}
+
+/* DASHBOARD */
+
+.dashboard-panel {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 28px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: var(--navy);
+    color: #dbe4ff;
+    padding: 35px 7%;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.site-footer p {
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        padding: 18px 5%;
+        flex-direction: column;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .search-form {
+        flex-direction: column;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 0;
+    }
+
+    .form-container {
+        margin: 30px 5%;
+        padding: 25px;
+    }
+}
